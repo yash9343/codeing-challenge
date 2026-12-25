@@ -108,3 +108,13 @@ We also prefer the use of minimal dependencies.
 Please send through any other code or projects that you're proud of and would like to share with us.
 
 Any feedback on the coding challenge once you're done is also appreciated!
+
+## How to run
+1. cd client, then: npm install, then: npm run build
+2. cd ../server, then: npm install, then: node index.js
+3. Open http://localhost:5000
+
+## Pages
+/signup, /login, / (Go To Menu), /menu, /order-summary, /checkout (Thank You)
+
+User data is saved in server/credentials.json (passwords are hashed).
